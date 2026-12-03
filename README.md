@@ -1,8 +1,16 @@
-# 陈浩 · Ryuchen
+<h1 align="center">陈浩 · Ryuchen</h1>
 
-[简体中文](#简体中文) · [English](#english)
+<p align="center">
+  <img src="assets/signal-hero.svg" width="760" alt="" />
+</p>
 
-<p>
+<p align="center">
+  <a href="#简体中文"><img src="assets/nav-zh.svg" width="89" alt="简体中文" /></a>
+  <a href="#english"><img src="assets/nav-en.svg" width="84" alt="English" /></a>
+  <a href="https://ryuchen.github.io/"><img src="assets/nav-blog.svg" width="121" alt="Sweet House 技术博客 / Technical blog" /></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/Ryuchen/FireWatch/blob/main/Agent.md"><img src="assets/ai-coding.svg" width="250" alt="Codex &amp; AI Coding: public example of an agent specification" /></a>
   <a href="https://github.com/Ryuchen/CicadaX"><img src="assets/cicadax.svg" width="250" alt="CicadaX: local AI security learning workbench" /></a>
   <a href="https://github.com/Ryuchen/FireWatch"><img src="assets/firewatch.svg" width="250" alt="FireWatch: local stock research workbench" /></a>
