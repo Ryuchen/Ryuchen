@@ -1,93 +1,24 @@
-<div align="center">
-  <h3 align="center">欢迎!
-    <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25"> 
-    您点开我的个人信息
-    <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50">
-  </h3>
-</div>
+# 陈浩 · Ryuchen
 
-<div align="center">
-  <p>
-    Welcome! Thanks for watching My Personal Profile
-    <br />
-    <a href="https://ryuchen.club"><strong>Personal Blog here »</strong></a>
-    <br />
-  </p>
-</div>
+**安全工程 × AI 安全 × 本地工具**
 
-<div align="center">
-  <a><img alt="GitHub followers" src="https://img.shields.io/github/followers/Ryuchen?style=social"></a>
-  <a><img alt="GitHub Sponsors" src="https://img.shields.io/github/sponsors/Ryuchen?style=social"></a>
-</div>
+我做过恶意代码沙箱、端点检测与响应（EDR），也参与过全流量存储、蜜罐和威胁情报产品的设计。我喜欢把分散的资料、实验和判断依据整理到同一个工作台里，让结论可以回到原始证据核对。
 
-<br />
+I'm Chen Hao, a security engineer building local-first tools for AI security learning, detection engineering, and research.
 
-#### **自我介绍** 
-> Self-introduction
+[技术博客 · Sweet House](https://ryuchen.github.io/) · [代码片段](https://ryuchen.github.io/snippet/) · [更多项目](https://github.com/Ryuchen?tab=repositories)
 
-![visitor](https://visitor-badge.glitch.me/badge?page_id=ryuchen.visitor-badge)
+## 近期项目 / Recent projects
 
-我的名字叫做 陈浩 ([@Ryuchen](https://github.com/Ryuchen))， 是一名来自中国的开发爱好者。
-- 2012年，我就读于[北京信息科技大学](https://www.bistu.edu.cn)信息管理与信息系统学院正式踏入软件开发行业；
-- 2015年，在大学毕业前，我加入了[华为](https://www.huawei.com/cn/corporate-information)政企安全-防火墙部门进行实习，误打误撞的进入了网络安全行业；
-- 2016年，结束为期四个月的实习后，我跟随当时带我的师傅一起创立了[北京金睛云华科技有限公司](http://www.geyecloud.com/)，一直参与整个公司所有安全产品的架构设计工作，其中研发任务主要负责人工智能沙箱产品线；
-- 2019年，我辞去了工作，重新回到母校进行深造，有幸再次成为[北京信息科技大学](https://www.bistu.edu.cn)网络空间安全专业的研究生；
-- 2021年，在社会实习时，再次回到原来的公司负责三款产品线的管理和架构设计工作，并于一年的时间内推出了三款产品的第一个商业版本：
-    - 全流量存储产品
-    - 蜜罐产品
-    - 威胁情报产品
-- 2022年，顺利完成了学业的我，入职了[字节跳动](https://www.bytedance.com/)负责管理自研EDR产品的研发管理和架构设计工作。
+| 项目 | 做什么 |
+| --- | --- |
+| [**CicadaX**](https://github.com/Ryuchen/CicadaX) | 本地 AI 安全学习工作台。把课程、文档和问答放到一张画布上，带着原文向自己选的 Agent 追问。 |
+| [**FireWatch · 吹哨人**](https://github.com/Ryuchen/FireWatch) | 本地股票研究工作台。用行情和 K 线核对信号，把研究依据和模拟交易留在同一个账户里复盘。 |
 
-Hi, my name is Chen Hao ([@Ryuchen](https://github.com/Ryuchen)), a program development enthusiast from China. 
-- In 2012, I studied at [Beijing Information Technology University](https://www.bistu.edu.cn) School of Information Management and Information Systems and officially entered the software development industry;
-- In 2015, before graduating from university, I joined the [Huawei](https://www.huawei.com/cn/corporate-information) government and enterprise security-firewall department for an internship, and entered the network security industry by accident;
-- In 2016, after the four-month internship, I founded [Beijing Jinjing Yunhua Technology Co., Ltd.](http://www.geyecloud.com/) with my master at the time, and has been involved in all aspects of the company. Architectural design of security products, in which the R&D task is mainly responsible for the artificial intelligence sandbox product line;
-- In 2019, I quit my job and went back to my alma mater for further study. I was fortunate to be a graduate student of [Beijing Information Science and Technology University](https://www.bistu.edu.cn) majoring in cyberspace security again;
-- In 2021, during the social internship, I returned to the original company to be responsible for the management and architecture design of the three product lines, and launched the first commercial version of the three products within one year:
-    - Full flow storage products
-    - Honeypot products
-    - Threat Intelligence Center Products
-- In 2022, after successfully completing my studies, I joined [ByteDance] (https://www.bytedance.com/) to manage the R&D management and architecture design of self-developed EDR products.
+## 早期项目与笔记 / Earlier work
 
-<a>
-  <span height="20px"></span>
-  <img align="right" alt="GIF" src="https://cdn.jsdelivr.net/gh/abhisheknaiidu/abhisheknaiidu@master/code.gif" height="320" />
-</a>
+- [**Panda-Sandbox**](https://github.com/Ryuchen/Panda-Sandbox)：基于开源 Cuckoo 的沙箱改造实验。
+- [**DeadPool**](https://github.com/Ryuchen/DeadPool)：用 Celery 做分布式数据采集和任务调度的实验。
+- [**Machine Learning Notes**](https://github.com/Ryuchen/Machine-Learning-Notes)：《机器学习》（周志华）的读书笔记。
 
-
-#### **目前情况**
-> Current Situation
-
-👨🏽‍💻 目前自己在编写一些比较酷的项目(I’m currently working on something cool);
-
-+ [Panda-Sandbox](https://github.com/Ryuchen/Panda-Sandbox)
-+ [Deadpool](https://github.com/Ryuchen/Deadpool)
-+ [FireWatch](https://github.com/Ryuchen/FireWatch)
-
-
-🌱 在校期间学习自然语言处理相关内容(I’m currently learning NLP knowledge);
-
-+ [ML-Notes](https://github.com/Ryuchen/Machine-Learning-Notes)
-
-#### **语言和工具** 
-> Languages and Tools
-
-* [![Vue][Vue.js]][Vue-url]
-
-#### **Github 状态** 
-> Github Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Ryuchen&show_icons=true" alt="Ryuchen" />
-</p>
-
-#### **联系我的方式**
-> Contact Me
-
-<em><b>I love connecting with different people</b> so if you want to say hi, <b>I'll be happy to meet you more!</b> :)</em>
-
-想要对我了解更多？(More information about me?)  👉 [这里 (Here)](https://ryuchen.club/about) 👈 <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60">
-
-
-[Vue.js]: https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D
-[Vue-url]: https://vuejs.org/
+我在北京信息科技大学学习信息管理和网络空间安全，从企业防火墙走入安全行业，后来做过沙箱研发和 EDR 架构。想交流项目，欢迎在对应仓库开 Issue。
