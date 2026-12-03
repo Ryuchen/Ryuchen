@@ -2,6 +2,12 @@
 
 [简体中文](#简体中文) · [English](#english)
 
+<p>
+  <a href="https://github.com/Ryuchen/FireWatch/blob/main/Agent.md"><img src="assets/ai-coding.svg" width="250" alt="Codex &amp; AI Coding: public example of an agent specification" /></a>
+  <a href="https://github.com/Ryuchen/CicadaX"><img src="assets/cicadax.svg" width="250" alt="CicadaX: local AI security learning workbench" /></a>
+  <a href="https://github.com/Ryuchen/FireWatch"><img src="assets/firewatch.svg" width="250" alt="FireWatch: local stock research workbench" /></a>
+</p>
+
 ## 简体中文
 
 **安全工程 · AI 安全 · 本地工具**
@@ -9,6 +15,10 @@
 你好，我是陈浩。我的工作经历涵盖恶意代码沙箱、端点检测与响应（EDR）、全流量存储、蜜罐和威胁情报。我喜欢把分散的资料、实验和判断依据整理到同一个工作台里，让结论可以回到原始证据核对。
 
 [技术博客 · Sweet House](https://ryuchen.github.io/) · [代码片段](https://ryuchen.github.io/snippet/) · [全部仓库](https://github.com/Ryuchen?tab=repositories)
+
+### Codex 与 AI 编程
+
+[FireWatch 的公开 Agent 规范](https://github.com/Ryuchen/FireWatch/blob/main/Agent.md)展示了一个仓库如何声明目标、证据要求和行为边界。
 
 ### 近期项目
 
@@ -32,6 +42,10 @@
 Hi, I’m Chen Hao. My work has covered malware sandboxes, endpoint detection and response (EDR), full-packet capture and storage, honeypots, and threat intelligence. I like building workbenches that keep source material, experiments, and decisions together so the conclusions can be checked against the evidence.
 
 [Technical blog · Sweet House](https://ryuchen.github.io/) · [Code snippets](https://ryuchen.github.io/snippet/) · [All repositories](https://github.com/Ryuchen?tab=repositories)
+
+### Codex and AI coding
+
+[FireWatch’s public agent specification](https://github.com/Ryuchen/FireWatch/blob/main/Agent.md) shows how a repository documents goals, evidence requirements, and guardrails.
 
 ### Recent projects
 
