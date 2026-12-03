@@ -16,6 +16,10 @@
   <a href="https://github.com/Ryuchen/FireWatch"><img src="assets/firewatch.svg" width="250" alt="FireWatch: local stock research workbench" /></a>
 </p>
 
+<p align="center">
+  <a href="https://chatgpt.com/u/chenhaom1993"><img src="assets/codex-usage.svg" width="360" alt="Codex 累计用量 / lifetime usage: 624.4 亿 tokens (62.44B), 2026-12-03 snapshot" /></a>
+</p>
+
 ## 简体中文
 
 **安全工程 · AI 安全 · 本地工具**
