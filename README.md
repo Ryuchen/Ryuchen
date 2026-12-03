@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ryuchen/FireWatch/blob/main/Agent.md"><img src="assets/ai-coding.svg" width="250" alt="Codex &amp; AI Coding: public example of an agent specification" /></a>
+  <a href="https://chatgpt.com/u/chenhaom1993"><img src="assets/ai-coding.svg" width="250" alt="Codex &amp; AI Coding: Ryuchen’s ChatGPT profile" /></a>
   <a href="https://github.com/Ryuchen/CicadaX"><img src="assets/cicadax.svg" width="250" alt="CicadaX: local AI security learning workbench" /></a>
   <a href="https://github.com/Ryuchen/FireWatch"><img src="assets/firewatch.svg" width="250" alt="FireWatch: local stock research workbench" /></a>
 </p>
