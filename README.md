@@ -1,24 +1,49 @@
 # 陈浩 · Ryuchen
 
-**安全工程 × AI 安全 × 本地工具**
+[简体中文](#简体中文) · [English](#english)
 
-我做过恶意代码沙箱、端点检测与响应（EDR），也参与过全流量存储、蜜罐和威胁情报产品的设计。我喜欢把分散的资料、实验和判断依据整理到同一个工作台里，让结论可以回到原始证据核对。
+## 简体中文
 
-I'm Chen Hao, a security engineer building local-first tools for AI security learning, detection engineering, and research.
+**安全工程 · AI 安全 · 本地工具**
 
-[技术博客 · Sweet House](https://ryuchen.github.io/) · [代码片段](https://ryuchen.github.io/snippet/) · [更多项目](https://github.com/Ryuchen?tab=repositories)
+你好，我是陈浩。我的工作经历涵盖恶意代码沙箱、端点检测与响应（EDR）、全流量存储、蜜罐和威胁情报。我喜欢把分散的资料、实验和判断依据整理到同一个工作台里，让结论可以回到原始证据核对。
 
-## 近期项目 / Recent projects
+[技术博客 · Sweet House](https://ryuchen.github.io/) · [代码片段](https://ryuchen.github.io/snippet/) · [全部仓库](https://github.com/Ryuchen?tab=repositories)
+
+### 近期项目
 
 | 项目 | 做什么 |
 | --- | --- |
 | [**CicadaX**](https://github.com/Ryuchen/CicadaX) | 本地 AI 安全学习工作台。把课程、文档和问答放到一张画布上，带着原文向自己选的 Agent 追问。 |
 | [**FireWatch · 吹哨人**](https://github.com/Ryuchen/FireWatch) | 本地股票研究工作台。用行情和 K 线核对信号，把研究依据和模拟交易留在同一个账户里复盘。 |
 
-## 早期项目与笔记 / Earlier work
+### 早期项目与笔记
 
 - [**Panda-Sandbox**](https://github.com/Ryuchen/Panda-Sandbox)：基于开源 Cuckoo 的沙箱改造实验。
 - [**DeadPool**](https://github.com/Ryuchen/DeadPool)：用 Celery 做分布式数据采集和任务调度的实验。
 - [**Machine Learning Notes**](https://github.com/Ryuchen/Machine-Learning-Notes)：《机器学习》（周志华）的读书笔记。
 
-我在北京信息科技大学学习信息管理和网络空间安全，从企业防火墙走入安全行业，后来做过沙箱研发和 EDR 架构。想交流项目，欢迎在对应仓库开 Issue。
+我在北京信息科技大学学习信息管理和网络空间安全，从企业防火墙走入安全行业。想交流项目，欢迎在对应仓库开 Issue。
+
+## English
+
+**Security engineering · AI security · Local-first tools**
+
+Hi, I’m Chen Hao. My work has covered malware sandboxes, endpoint detection and response (EDR), full-packet capture and storage, honeypots, and threat intelligence. I like building workbenches that keep source material, experiments, and decisions together so the conclusions can be checked against the evidence.
+
+[Technical blog · Sweet House](https://ryuchen.github.io/) · [Code snippets](https://ryuchen.github.io/snippet/) · [All repositories](https://github.com/Ryuchen?tab=repositories)
+
+### Recent projects
+
+| Project | What it does |
+| --- | --- |
+| [**CicadaX**](https://github.com/Ryuchen/CicadaX) | A local AI security learning workbench. Explore courses, documents, and conversations on a shared canvas, then bring the source material to an agent of your choice. |
+| [**FireWatch**](https://github.com/Ryuchen/FireWatch) | A local stock research workbench. Check signals against quotes and candlestick charts, and keep your research and paper trades together for review. |
+
+### Earlier work and notes
+
+- [**Panda-Sandbox**](https://github.com/Ryuchen/Panda-Sandbox): An experimental rework of the open-source Cuckoo sandbox.
+- [**DeadPool**](https://github.com/Ryuchen/DeadPool): An experiment in distributed data collection and task scheduling with Celery.
+- [**Machine Learning Notes**](https://github.com/Ryuchen/Machine-Learning-Notes): Reading notes on *Machine Learning* by Zhi-Hua Zhou.
+
+I studied information management and cybersecurity at Beijing Information Science and Technology University and got my start in security working on enterprise firewalls. For project discussions, feel free to open an issue in the relevant repository.
