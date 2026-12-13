@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" shape-rendering="crispEdges">
+  <title>CicadaX</title>
+  <path fill="#141b34" d="M8 2h1v1h1v1h4V3h1V2h1v2h1v4h-1v1h2v1h2v2h1v2h1v2h1v6h-5v-1h-2v-2h-2v1h-1v2h-2v-2h-1v-1H8v2H6v1H1v-6h1v-2h1v-2h1v-2h2V9h2V8H7V4h1z"/>
+  <path fill="#8561c4" d="M8 6h8v2h-2v2h2v1h2v1h2v3h1v2h1v4h-3v-1h-2v-2h-2v-2h-2v3h-2v-3H9v2H7v2H5v1H2v-4h1v-2h1v-3h2v-1h2v-1h2V8H8z"/>
+  <path fill="#d0beff" d="M6 11h3v2H7v2H5v2H3v-2h1v-3h2zm9 0h3v1h2v3h1v2h-2v-2h-2v-2h-2zM9 8h6v1H9z"/>
+  <path fill="#7deacb" d="M8 5h2v2H8zm6 0h2v2h-2zm-3 5h2v2h-2zm0 3h2v1h-2zm0 2h2v1h-2z"/>
+  <path fill="#faf1ff" d="M8 5h1v1H8zm6 0h1v1h-1zM4 14h2v1H4zm14 0h2v1h-2z"/>
+</svg>
