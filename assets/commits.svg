@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="852" height="280" viewBox="0 0 852 280" role="img" aria-labelledby="title info">
-<title id="title">1,739 public commits on 28 active days</title>
+<title id="title">1,752 public commits on 29 active days</title>
 <desc id="info">2026-09-21 to 2026-12-15. One column per week, Monday to Sunday. Public GitHub commit contributions only.</desc>
 <style>@media(max-width:600px){.axis{font-size:21px}.legend{font-size:18px}.heading{font-size:21px;letter-spacing:1px}.days{font-size:25px}.compact{display:inline}.full{display:none}}</style>
 <rect width="852" height="280" rx="14" fill="#11192f"/>
 <g font-family="ui-monospace, Menlo, Consolas, monospace" fill="#b3c2de" font-size="15">
 <path d="M30 35h7l4-9 7 19 5-10h8" stroke="#61ecd2" stroke-width="3" fill="none"/>
 <text class="heading" x="74" y="41" fill="#78efd5" font-weight="bold" letter-spacing="2">PUBLIC COMMITS</text>
-<text x="26" y="124" fill="#fff1d2" font-size="78" font-weight="bold">1,739</text>
-<text class="days" x="31" y="162" font-size="19" fill="#e1e9fa">28 active days</text>
+<text x="26" y="124" fill="#fff1d2" font-size="78" font-weight="bold">1,752</text>
+<text class="days" x="31" y="162" font-size="19" fill="#e1e9fa">29 active days</text>
 <text class="full" x="31" y="192">2026.09.21 – 2026.12.15</text>
 <text class="compact" x="31" y="198" font-size="24" display="none">09.21 – 12.15</text>
 <g class="legend" text-anchor="middle" font-size="13">
@@ -113,9 +113,9 @@
 <rect x="760" y="112" width="29" height="25" rx="4" fill="#44ccb1"><title>2026-12-09 · 33</title></rect>
 <rect x="760" y="142" width="29" height="25" rx="4" fill="#248d88"><title>2026-12-10 · 10</title></rect>
 <rect x="760" y="172" width="29" height="25" rx="4" fill="#9ef5cd"><title>2026-12-11 · 68</title></rect>
-<rect x="760" y="202" width="29" height="25" rx="4" fill="#9ef5cd"><title>2026-12-12 · 81</title></rect>
+<rect x="760" y="202" width="29" height="25" rx="4" fill="#9ef5cd"><title>2026-12-12 · 78</title></rect>
 <rect x="760" y="232" width="29" height="25" rx="4" fill="#248d88"><title>2026-12-13 · 19</title></rect>
 <rect x="794" y="52" width="29" height="25" rx="4" fill="#235866"><title>2026-12-14 · 1</title></rect>
-<rect x="794" y="82" width="29" height="25" rx="4" fill="#25334f"><title>2026-12-15 · 0</title></rect>
+<rect x="794" y="82" width="29" height="25" rx="4" fill="#248d88"><title>2026-12-15 · 16</title></rect>
 </g></g>
 </svg>

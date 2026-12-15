@@ -30,9 +30,9 @@
 </tr>
 <tr>
 <td width="450" align="center" valign="top">
-  <a href="https://github.com/Ryuchen/omlx"><img src="assets/pins/chip.svg" width="48" alt="" /><br /><strong>oMLX</strong></a><br />
-  用 C++ 在 M1 Max 上跑本地模型<br />
-  <sub><a href="https://github.com/Ryuchen/omlx/blob/develop/local/m1max/README.md">原生版</a> · <a href="https://github.com/Ryuchen/omlx/releases/tag/v0.8.7r4">v0.8.7r4</a> · Fork</sub>
+  <a href="https://github.com/Ryuchen/Gabbro"><img src="assets/pins/folder.svg" width="48" alt="" /><br /><strong>Gabbro</strong></a><br />
+  LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar<br />
+  <sub><a href="https://github.com/Ryuchen/Gabbro/releases/tag/v0.8.7r4">v0.8.7r4</a></sub>
 </td>
 <td width="450" align="center" valign="top">
   <a href="https://github.com/Ryuchen/FireWatch"><img src="assets/pins/chart.svg" width="48" alt="" /><br /><strong>FireWatch</strong></a><br />
