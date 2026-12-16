@@ -32,7 +32,7 @@
 <td width="450" align="center" valign="top">
   <a href="https://github.com/Ryuchen/Gabbro"><img src="assets/pins/folder.svg" width="48" alt="" /><br /><strong>Gabbro</strong></a><br />
   LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar<br />
-  <sub><a href="https://github.com/Ryuchen/Gabbro/releases/tag/v0.8.7r4">v0.8.7r4</a></sub>
+  <sub><a href="https://github.com/Ryuchen/Gabbro/releases/tag/v0.9.0">v0.9.0</a></sub>
 </td>
 <td width="450" align="center" valign="top">
   <a href="https://github.com/Ryuchen/FireWatch"><img src="assets/pins/chart.svg" width="48" alt="" /><br /><strong>FireWatch</strong></a><br />
