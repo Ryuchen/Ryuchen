@@ -7,8 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="https://ryuchen.github.io/">技术博客</a>　·　
-  <a href="https://ryuchen.github.io/snippet/">代码片段</a>　·　
+  <a href="https://ryuchen.github.io/">Sweet House</a>　·　
+  <a href="https://ryuchen.github.io/series/">专栏</a>　·　
+  <a href="https://ryuchen.github.io/projects/">项目</a>　·　
   <a href="https://github.com/Ryuchen?tab=repositories">全部仓库</a>
 </p>
 
